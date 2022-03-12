@@ -1,4 +1,10 @@
-# Biotools documentation
+# Description of the biotools package
+
+# Installation
+
+# Configuration
+
+# Module documetation (biotools)
 
 ## Data structure
 
@@ -8,4 +14,14 @@ msg.payload.protenin: aminoacide sequence (ESPECIFICAR CHARS)
 
 msg.payload.information: sequence information (ESPECIFICAR QUE HI HAURÀ CASOS ESPECIALS)
 
-## Modules
+## Nodes
+
+### Raw preprocessing
+
+**Description**:
+
+**Input**:
+
+**Outputs**:
+
+**Parameters**:
