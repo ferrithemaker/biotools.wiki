@@ -1,10 +1,22 @@
 # Description of the biotools Node-RED package(s)
 
-# Installation
+# Pre-requisites installation
 
-# Configuration
+To use the biotools Node-RED package you will need to install node.js and Node-RED software.
+
+You can install node.js for you OS following the instructions from https://nodejs.org/es/
+
+After installing the node.js Javascript runtime enviroment you need to download, install and start the Node-RED package itself following the instructions from https://nodered.org/docs/getting-started/
+
+After starting the Node-RED 
+
+# Installation of the biotools package
+
+Wen 
 
 # Documetation (biotools main module)
+
+## Introduction
 
 ## Data structure
 
