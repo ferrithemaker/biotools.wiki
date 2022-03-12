@@ -8,11 +8,15 @@ You can install node.js for you OS following the instructions from https://nodej
 
 After installing the node.js Javascript runtime enviroment you need to download, install and start the Node-RED package itself following the instructions from https://nodered.org/docs/getting-started/
 
-After starting the Node-RED 
+After starting the Node-RED instance you can access to the main Node-RED web interface accesing at http://localhost:1880/
 
 # Installation of the biotools package
 
-Wen 
+After running the local Node-RED instance you will be able to install any of the Node-RED contrib packages from the Manage Palette option of the main menu (upper right corner of the screen).
+
+You must install _node-red-contrib-biotools_ package. This is the main package of the biotools project.
+
+After installing the _node-red-contrib-biotools_ you will have all the biotools nodes available on the Node-RED modules / nodes section (left section of the screen)
 
 # Documetation (biotools main module)
 
