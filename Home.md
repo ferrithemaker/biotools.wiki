@@ -8,7 +8,7 @@
 
 ## Data structure
 
-the msg.payload property. The msg.payload property includes an object with 3 string-type properties.
+The Node-RED msg.payload property includes an object with 3 properties:
 
 * msg.payload.sequence: this string type property can include a nucleotide sequence (actgu) in lowercase.
 
