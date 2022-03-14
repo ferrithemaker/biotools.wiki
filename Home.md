@@ -99,3 +99,20 @@ The traslation procedure will silenty igonore degenerated base symobols to avoid
 **Outputs**:
 
 **Parameters**:
+
+### Is degenerate
+
+**Description**:
+
+**Input**:
+
+The origial sequence is expected on msg.payload.sequence.
+
+**Outputs**:
+
+2 outputs:
+
+- First output: if sequence contanins degenerate base symbols, the msg.payload.sequence is redirected to the first output.
+- Second output: if sequence not contanins degenerate base symbols, the msg.payload.sequence is redirected to the second output.
+
+**Parameters**:
