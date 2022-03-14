@@ -26,11 +26,13 @@ After installing the _node-red-contrib-biotools_ you will have all the biotools 
 
 The Node-RED msg.payload property includes an object with 3 properties:
 
-* msg.payload.sequence: this string type property can include a nucleotide sequence (actgu) in lowercase.
+* msg.payload.sequence: this string type property can include a nucleotide sequence (ACTGUNKSYMWRBDHV-) in uppercase.
 
-* msg.payload.protein: this string type property can include an amino acid sequence (ADERNCFGQHILKMPSYTWVU-) in uppercase.
+* msg.payload.protein: this string type property can include an amino acid sequence (ADERNCFGQHILKMPSYTWVU*-) in uppercase.
 
-* msg.payload.information: this property can handle a raw string type data or an object of more detailed information (refer to specific node documentation for more details)
+* msg.payload.information: this property can handle a raw string type or an structured object data with the information about the sequence (refer to specific node documentation for more details).
+
+The nucletodie and amino acid symobls are defined by IUPAC.
 
 In most cases, not all the properties will be set up after the node execution, it depends on node functionality, check each node documentation for further and more detailed information.
 
@@ -49,6 +51,48 @@ In most cases, not all the properties will be set up after the node execution, i
 ### Fasta reading
 
 **Description**:
+
+**Input**:
+
+**Outputs**:
+
+**Parameters**:
+
+### Reverse
+
+**Description**:
+
+**Input**:
+
+**Outputs**:
+
+**Parameters**:
+
+### Complement
+
+**Description**:
+
+**Input**:
+
+**Outputs**:
+
+**Parameters**:
+
+### Transcription
+
+**Description**:
+
+**Input**:
+
+**Outputs**:
+
+**Parameters**:
+
+### Translation
+
+**Description**:
+
+The traslation procedure will silenty igonore degenerated base symobols to avoid multiple amino acid sequences.
 
 **Input**:
 
