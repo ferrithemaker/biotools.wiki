@@ -106,7 +106,7 @@ The traslation procedure will silenty igonore degenerated base symobols to avoid
 
 **Input**:
 
-The origial sequence is expected on msg.payload.sequence.
+The original sequence is expected on msg.payload.sequence.
 
 **Outputs**:
 
