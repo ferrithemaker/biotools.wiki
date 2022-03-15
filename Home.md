@@ -46,6 +46,8 @@ In most cases, not all the properties will be set up after the node execution, i
 
 **Description**:
 
+This node reads and parses a unformated nucleotide or amino acid sequence.
+
 **Input**:
 
 **Outputs**:
@@ -54,7 +56,21 @@ In most cases, not all the properties will be set up after the node execution, i
 
 ### Fasta reading
 
-**Description**:
+**Description**: 
+
+This node reads and parses a FASTA format file.
+
+**Input**:
+
+**Outputs**:
+
+**Parameters**:
+
+### GenBank reading
+
+**Description**: 
+
+This node reads and parses a GenBank format file.
 
 **Input**:
 
@@ -66,6 +82,8 @@ In most cases, not all the properties will be set up after the node execution, i
 
 **Description**:
 
+This node returns a reverse sequence of the original nucleotide sequence.
+
 **Input**:
 
 **Outputs**:
@@ -75,6 +93,8 @@ In most cases, not all the properties will be set up after the node execution, i
 ### Complement
 
 **Description**:
+
+This node returns the complementary sequence of the original nucleotide sequence.
 
 **Input**:
 
@@ -86,6 +106,8 @@ In most cases, not all the properties will be set up after the node execution, i
 
 **Description**:
 
+This node returns the RNAm transcription sequence of the original DNA sequence.
+
 **Input**:
 
 **Outputs**:
@@ -95,6 +117,8 @@ In most cases, not all the properties will be set up after the node execution, i
 ### Translation
 
 **Description**:
+
+This node returns de amino acid translation of the original RNAm sequence.
 
 The traslation procedure will silenty igonore degenerated base symobols to avoid multiple amino acid sequences.
 
