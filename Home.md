@@ -132,6 +132,8 @@ The traslation procedure will silenty igonore degenerated base symobols to avoid
 
 **Description**:
 
+This node checks of the original sequence of nucleotides contains degenerate base symbols. 
+
 **Input**:
 
 The original sequence is expected on msg.payload.sequence.
