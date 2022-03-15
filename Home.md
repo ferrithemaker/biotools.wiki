@@ -34,6 +34,7 @@ The Node-RED msg.payload property includes an object with 3 properties:
    * msg.payload.information.db: 
    * msg.payload.information.id:
    * msg.payload.information.infodata:
+   * msg.payload.information.extradata:
 
 The nucletodie and amino acid symobls are defined by IUPAC.
 
