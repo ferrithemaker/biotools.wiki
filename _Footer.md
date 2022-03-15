@@ -1,1 +1,1 @@
-by Ferran Fàbregas, 2022.
+by Ferran Fàbregas, 2022
