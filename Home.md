@@ -30,7 +30,13 @@ The Node-RED msg.payload property includes an object with 3 properties:
 
 * msg.payload.protein: this string type property can include an amino acid sequence (ADERNCFGQHILKMPSYTWVU*-) in uppercase.
 
-* msg.payload.information: this property can handle a raw string type or an structured object data with the information about the sequence (refer to specific node documentation for more details).
+* msg.payload.information: this property includes an structured object with data about the sequence information.
+
+* * msg.payload.information.db:
+
+* * msg.payload.information.id:
+
+* * msg.payload.information.infodata:
 
 The nucletodie and amino acid symobls are defined by IUPAC.
 
