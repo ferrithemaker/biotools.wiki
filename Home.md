@@ -31,7 +31,7 @@ The Node-RED msg.payload property includes an object with 3 properties:
 * msg.payload.protein: this string type property can include an amino acid sequence (ADERNCFGQHILKMPSYTWVU*-) in uppercase.
 
 * msg.payload.information: this property includes an structured object with data about the sequence information.
-   * msg.payload.information.db:
+   * msg.payload.information.db: 
    * msg.payload.information.id:
    * msg.payload.information.infodata:
 
