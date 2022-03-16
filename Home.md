@@ -22,7 +22,7 @@ After installing the _node-red-contrib-biotools_ you will have all the biotools 
 
 ## Introduction
 
-The goal of this project is the development of a genetic's related bioinfomatics toolkit based on Node-RED software. This toolkit (biotools) includes several modules and nodes, allowing the integration with more than 3000 existing Node-RED flows. 
+The goal of this project is the development of a genetic's related bioinfomatics toolkit based on Node-RED software. This toolkit (biotools) includes several modules and nodes, allowing the integration with more than 3000 existing Node-RED modules. 
 
 ## Functionalities
 
