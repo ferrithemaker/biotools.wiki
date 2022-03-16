@@ -61,17 +61,7 @@ _node-red-contrib-biotools_
 [Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse)
 
 
-### Complement
 
-**Description**:
-
-This node returns the complementary sequence of the original nucleotide sequence.
-
-**Input**:
-
-**Outputs**:
-
-**Parameters**:
 
 ### Transcription
 
