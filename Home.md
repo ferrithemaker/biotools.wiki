@@ -34,19 +34,8 @@ _node-red-contrib-biotools_
 
 **Nodes**
 
+[Raw processing](https://github.com/ferrithemaker/biotools/wiki/Raw-preprocessing)
 
-
-### Raw preprocessing
-
-**Description**:
-
-This node reads and parses a unformated nucleotide or amino acid sequence.
-
-**Input**:
-
-**Outputs**:
-
-**Parameters**:
 
 ### Fasta reading
 
