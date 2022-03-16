@@ -32,7 +32,7 @@ This package is a node-red module implementing bioinformatic tools such as:
 - FASTA file reading and parsing.
 - Genbank file reading and parsing.
 - Reverse sequencing.
-- Complementary sequence (Parameters: ADN / ARN).
+- Complementary sequence.
 - Transcription.
 - Translation.
 - Sequence management.
