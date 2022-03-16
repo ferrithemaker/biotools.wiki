@@ -67,3 +67,10 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 - [Translation](https://github.com/ferrithemaker/biotools/wiki/Translation-node)
 
 - [Is degenerate](https://github.com/ferrithemaker/biotools/wiki/Is_degenerate-node)
+
+### Recomended Node-RED complementary nodes
+
+- storage: read file
+
+- storage: write file
+
