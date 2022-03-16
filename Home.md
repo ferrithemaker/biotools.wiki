@@ -62,6 +62,7 @@ _node-red-contrib-biotools_
 
 [Complement](https://github.com/ferrithemaker/biotools/wiki/Complement-node)
 
+[Transcription](https://github.com/ferrithemaker/biotools/wiki/Transcription-node)
 
 ### Translation
 
