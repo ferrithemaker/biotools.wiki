@@ -1,5 +1,3 @@
-# Fasta reading
-
 **Description**: 
 
 This node reads and parses a FASTA format file.
