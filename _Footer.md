@@ -1,1 +1,1 @@
-by Ferran Fàbregas, 2022
+Biotools Node-RED package created by Ferran Fàbregas, 2022
