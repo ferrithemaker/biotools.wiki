@@ -56,6 +56,7 @@ _node-red-contrib-biotools_
 
 [FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading)
 
+[Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading)
 
 ### Reverse
 
