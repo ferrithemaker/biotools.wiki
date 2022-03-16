@@ -52,15 +52,15 @@ _node-red-contrib-biotools_
 
 **Nodes**
 
-[Raw processing](https://github.com/ferrithemaker/biotools/wiki/Raw-preprocessing)
+[Raw processing](https://github.com/ferrithemaker/biotools/wiki/Raw-preprocessing-node)
 
-[FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading)
+[FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading-node)
 
-[Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading)
+[Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading-node)
 
-[Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse)
+[Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse-node)
 
-
+[Complement](https://github.com/ferrithemaker/biotools/wiki/Complement-node)
 
 
 ### Transcription
