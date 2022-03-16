@@ -58,17 +58,7 @@ _node-red-contrib-biotools_
 
 [Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading)
 
-### Reverse
 
-**Description**:
-
-This node returns a reverse sequence of the original nucleotide sequence.
-
-**Input**:
-
-**Outputs**:
-
-**Parameters**:
 
 ### Complement
 
