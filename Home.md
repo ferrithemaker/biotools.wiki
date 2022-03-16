@@ -58,6 +58,7 @@ _node-red-contrib-biotools_
 
 [Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading)
 
+[Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse)
 
 
 ### Complement
