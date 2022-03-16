@@ -63,18 +63,6 @@ _node-red-contrib-biotools_
 [Complement](https://github.com/ferrithemaker/biotools/wiki/Complement-node)
 
 
-### Transcription
-
-**Description**:
-
-This node returns the RNAm transcription sequence of the original DNA sequence.
-
-**Input**:
-
-**Outputs**:
-
-**Parameters**:
-
 ### Translation
 
 **Description**:
