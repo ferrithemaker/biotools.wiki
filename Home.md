@@ -48,22 +48,22 @@ https://github.com/ferrithemaker/biotools/issues
 
 ### Main biotools module
 
-_node-red-contrib-biotools_
+Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 **Nodes**
 
-[Raw processing](https://github.com/ferrithemaker/biotools/wiki/Raw-preprocessing-node)
+- [Raw processing](https://github.com/ferrithemaker/biotools/wiki/Raw-preprocessing-node)
 
-[FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading-node)
+- [FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading-node)
 
-[Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading-node)
+- [Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading-node)
 
-[Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse-node)
+- [Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse-node)
 
-[Complement](https://github.com/ferrithemaker/biotools/wiki/Complement-node)
+- [Complement](https://github.com/ferrithemaker/biotools/wiki/Complement-node)
 
-[Transcription](https://github.com/ferrithemaker/biotools/wiki/Transcription-node)
+- [Transcription](https://github.com/ferrithemaker/biotools/wiki/Transcription-node)
 
-[Translation](https://github.com/ferrithemaker/biotools/wiki/Translation-node)
+- [Translation](https://github.com/ferrithemaker/biotools/wiki/Translation-node)
 
-[Is degenerate](https://github.com/ferrithemaker/biotools/wiki/Is_degenerate-node)
+- [Is degenerate](https://github.com/ferrithemaker/biotools/wiki/Is_degenerate-node)
