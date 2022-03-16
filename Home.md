@@ -35,6 +35,7 @@ This package is a node-red module implementing bioinformatic tools such as:
 - Complementary sequence (Parameters: ADN / ARN).
 - Transcription.
 - Translation.
+- Sequence management.
 
 This package is an alpha version for testing only purposes and there is no guarantee that the results will be accurate. 
 
@@ -67,6 +68,8 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 - [Translation](https://github.com/ferrithemaker/biotools/wiki/Translation-node)
 
 - [Is degenerate](https://github.com/ferrithemaker/biotools/wiki/Is_degenerate-node)
+
+- [Get subsequence](https://github.com/ferrithemaker/biotools/wiki/Get-subsequence-node)
 
 ### Recomended Node-RED complementary nodes
 
