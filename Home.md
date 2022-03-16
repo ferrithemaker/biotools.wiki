@@ -66,3 +66,4 @@ _node-red-contrib-biotools_
 
 [Translation](https://github.com/ferrithemaker/biotools/wiki/Translation-node)
 
+[Is degenerate](https://github.com/ferrithemaker/biotools/wiki/Is_degenerate-node)
