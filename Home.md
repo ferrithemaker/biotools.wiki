@@ -57,18 +57,6 @@ _node-red-contrib-biotools_
 [FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading)
 
 
-### GenBank reading
-
-**Description**: 
-
-This node reads and parses a GenBank format file.
-
-**Input**:
-
-**Outputs**:
-
-**Parameters**:
-
 ### Reverse
 
 **Description**:
