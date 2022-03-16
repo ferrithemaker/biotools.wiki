@@ -36,7 +36,7 @@ _node-red-contrib-biotools_
 
 [Raw processing](https://github.com/ferrithemaker/biotools/wiki/Raw-preprocessing)
 
-
+[FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading)
 
 
 ### GenBank reading
