@@ -70,7 +70,14 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 ### Recomended Node-RED complementary nodes
 
-- storage: read file
+- storage: read file (core)
+Reads the contents of a file as either a string or binary buffer.
 
-- storage: write file
+- storage: write file (core)
+Writes msg.payload to a file, either adding to the end or replacing the existing content. Alternatively, it can delete the file.
+
+- sequence: split (core)
+Splits a message into a sequence of messages.
+
+Check the help node option from Node-RED user interface for more information about the Node-RED nodes.
 
