@@ -10,7 +10,7 @@ _msg.payload_ : An unformated string sequence.
 
 _input_ : Defines the type of data that would be parsed. **_[nucleotide / amino acid]_** 
 
-_allow degenerate base symbols_ : Defines if the degenerate nucleotide base symbols defined by IUPAC/IUB will be parsed [yes / no]
+_allow degenerate base symbols_ : Defines if the degenerate nucleotide base symbols defined by IUPAC/IUB will be parsed. **_[yes / no]_**
 
 **Outputs** :
 
