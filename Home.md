@@ -78,7 +78,7 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 | Type | Format |
 | ---- | ------ |
-| local (i.e. no database reference) | lcl|integer lcl|string |
+| local (i.e. no database reference) | lcl\|integer lcl\|string |
 | GenInfo backbone seqid | bbs|integer |
 | GenInfo backbone moltype | bbm|integer |
 | GenInfo import ID | gim|integer |
