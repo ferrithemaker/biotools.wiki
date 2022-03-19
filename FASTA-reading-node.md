@@ -8,9 +8,9 @@ This node reads and parses a FASTA format file.
 
 **Parameters**:
 
-* _input_ : type of data from FASTA file. [nucleotide / protein]
+* _input_ : Type of data from FASTA file. [nucleotide / protein]
 
-* _seq. number_ : In case of multiFASTA file, select the FASTA data structure to be parsed _(default: 1)_. 
+* _seq. number_ : In case of multiFASTA file, the number of the FASTA data structure to be parsed _(default: 1)_. 
 
 **Outputs**:
 
@@ -21,10 +21,10 @@ The output Node-RED msg.payload property includes an object with 3 properties:
 * _msg.payload.protein_ : this string type property can include an amino acid sequence (ADERNCFGQHILKMPSYTWVU*-) in uppercase.
 
 * _msg.payload.information_ : this property includes an structured object with data about the sequence information.
-   * _msg.payload.information.db_ : 
-   * _msg.payload.information.id_ :
-   * _msg.payload.information.infodata_ :
-   * _msg.payload.information.extradata_:
+   * _msg.payload.information.db_ : Original information about the database.
+   * _msg.payload.information.id_ : Original information about the id of the data.
+   * _msg.payload.information.infodata_ : Relevant information data depending on the db.
+   * _msg.payload.information.extradata_: Any extra data from the information header of the FASTA file.
 
 The nucletodie and amino acid symobls are defined by IUB/IUPAC.
 
