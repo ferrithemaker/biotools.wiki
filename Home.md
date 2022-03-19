@@ -79,6 +79,37 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 **Amino acid notation by IUPAC/IUB**
 
+| Amino Acid Code | Meaning |
+| --------------- | ------- |
+| A | Alanine |
+| B | Aspartic acid (D) or Asparagine (N) |
+| C | Cysteine |
+| D | Aspartic acid |
+| E | Glutamic acid |
+| F | Phenylalanine |
+| G | Glycine |
+| H | Histidine |
+| I | Isoleucine |
+| J | Leucine (L) or Isoleucine (I) |
+| K | Lysine |
+| L | Leucine |
+| M | Methionine/Start codon |
+| N | Asparagine |
+| O | Pyrrolysine (rare) |
+| P | Proline | 
+| Q | Glutamine |
+| R | Arginine |
+| S | Serine |
+| T | Threonine |
+| U | Selenocysteine (rare) |
+| V | Valine |
+| W | Tryptophan |
+| Y | Tyrosine |
+| Z | Glutamic acid (E) or Glutamine (Q) |
+| X | any |
+| * | translation stop |
+| - | gap of indeterminate length |
+
 **Recomended Node-RED complementary nodes**
 
 - storage: read file (core)
