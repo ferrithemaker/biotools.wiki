@@ -91,7 +91,7 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 | RefSeq | ref\|accession\|name |
 | general database reference (a reference to a database that's not in this list) | gnl\|database\|integer gnl\|database\|string |
 | GenInfo integrated database | gi\|integer |
-| DDBJ | dbj|accession\|locus |
+| DDBJ | dbj\|accession\|locus |
 | PRF | prf\|accession\|name |
 | PDB | pdb\|entry\|chain |
 | third-party GenBank |	tpg\|accession\|name |
