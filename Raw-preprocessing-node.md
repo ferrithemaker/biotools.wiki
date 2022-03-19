@@ -1,6 +1,6 @@
-**Description**:
+**Description** :
 
-This node reads and parses a unformated nucleotide or amino acid sequence.
+This node reads and _eo_parses a unformated nucleotide or amino acid sequence.
 
 **Input** :
 
