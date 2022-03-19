@@ -2,7 +2,7 @@
 
 This node reads and parses a unformated nucleotide or amino acid sequence.
 
-**Input**:
+**Input** :
 
 __msg.payload__: An unformated string sequence.
 
