@@ -4,7 +4,6 @@ This node reads and parses a unformated nucleotide or amino acid sequence.
 
 **Input**:
 
-__msg.payload__
 __msg.payload__: An unformated string sequence.
 
 **Parameters**:
