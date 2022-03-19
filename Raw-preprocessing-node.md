@@ -1,7 +1,7 @@
 **Description** :
 
-This node reads and _eo_parses a unformated nucleotide or amino acid sequence.
-
+This node reads and _eo_ parses a unformated nucleotide or amino acid sequence.
+_e_
 **Input** :
 
 __msg.payload__: An unformated string sequence.
