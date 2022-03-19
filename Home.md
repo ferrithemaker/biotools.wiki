@@ -71,7 +71,15 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Get subsequence](https://github.com/ferrithemaker/biotools/wiki/Get-subsequence-node)
 
-### Recomended Node-RED complementary nodes
+### Appendices
+
+**FASTA supported db types**
+
+**Nucleic acid notation by IUPAC/IUB**
+
+**Amino acid notation by IUPAC/IUB**
+
+**Recomended Node-RED complementary nodes**
 
 - storage: read file (core)
 
