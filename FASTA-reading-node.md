@@ -20,6 +20,6 @@ The output Node-RED msg.payload property includes an object with 3 properties:
    * _msg.payload.information.infodata_ :
    * _msg.payload.information.extradata_:
 
-The nucletodie and amino acid symobls are defined by IUPAC.
+The nucletodie and amino acid symobls are defined by IUB/IUPAC.
 
 In most cases, not all the properties will be set up after the node execution, it depends on node functionality, check each node documentation for further and more detailed information.
