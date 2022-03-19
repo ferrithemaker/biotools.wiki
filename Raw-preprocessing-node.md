@@ -4,13 +4,16 @@ This node reads and parses a unformated nucleotide or amino acid sequence.
 
 **Input**:
 
-_msg.payload_: An unformated string sequence.
+__msg.payload__: An unformated string sequence.
 
 **Parameters**:
 
-_input_: Defines the type of data that would be parsed. [nucleotide / aminoacid] 
+__input__: Defines the type of data that would be parsed. **__[nucleotide / amino acid]__** 
 
-_allow degenerate base symbols_: Defines if the degenerate nucleotide base symbols defined by [yes / no]
+__allow degenerate base symbols__: Defines if the degenerate nucleotide base symbols defined by IUPAC/IUB will be parsed [yes / no]
 
 **Outputs**:
 
+__msg.payload.sequence__: String of parsed nucleotide sequence.
+
+__msg.payload.protein__: String of parsed amino acid sequence.
