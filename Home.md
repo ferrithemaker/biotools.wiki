@@ -73,7 +73,32 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 ### Appendices
 
-**FASTA supported db types**
+**FASTAs NCBI supported types**
+
+
+| Type | Format |
+| ---- | ------ |
+| local (i.e. no database reference) | lcl|integer lcl|string |
+| GenInfo backbone seqid | bbs|integer |
+| GenInfo backbone moltype | bbm|integer |
+| GenInfo import ID | gim|integer |
+| GenBank | gb|accession|locus |
+| EMBL | emb|accession|locus |
+| PIR | pir|accession|name |
+| SWISS-PROT | sp|accession|name |
+| patent | pat|country|patent|sequence-number |
+| pre-grant patent | pgp|country|application-number|sequence-number |
+| RefSeq | ref|accession|name |
+| general database reference (a reference to a database that's not in this list) | gnl|database|integer gnl|database|string |
+| GenInfo integrated database | gi|integer |
+| DDBJ | dbj|accession|locus |
+| PRF | prf|accession|name |
+| PDB | pdb|entry|chain |
+| third-party GenBank |	tpg|accession|name |
+| third-party EMBL | tpe|accession|name |
+| third-party DDBJ | tpd|accession|name |
+| TrEMBL | tr|accession|name |
+
 
 **Nucleic acid notation by IUPAC/IUB**
 
