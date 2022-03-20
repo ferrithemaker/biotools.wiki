@@ -1,14 +1,15 @@
-**Description**:
+**Description** :
 
 This node returns a reverse sequence of the original nucleotide sequence.
 
-**Input**:
+**Input** :
 
-**Parameters**:
+* _msg.payload.sequence_ : Original nucleotide string 
+
+**Parameters** :
 
 * _Name_ : Defines node custom name. Blank field means that the node has the default name.
 
+**Outputs** :
 
-
-**Outputs**:
-
+* _msg.payload.sequence_ : Reverse nucleotide string 
