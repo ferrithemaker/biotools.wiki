@@ -8,9 +8,11 @@ This node reads and parses a unformated nucleotide or amino acid sequence.
 
 **Parameters** :
 
-* _input_ : Defines the type of data that would be parsed. **_[nucleotide / amino acid]_** 
+* _Name_ : Defines node custom name. Blank field means that the node has the default name.
 
-* _allow degenerate base symbols_ : Defines if the degenerate nucleotide base symbols defined by IUPAC/IUB will be parsed. **_[yes / no]_**
+* _Input_ : Defines the type of data that would be parsed. **_[nucleotide / amino acid]_** 
+
+* _Allow degenerate base symbols_ : Defines if the degenerate nucleotide base symbols defined by IUPAC/IUB will be parsed. **_[yes / no]_**
 
 **Outputs** :
 
