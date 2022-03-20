@@ -8,5 +8,20 @@ This node reads and parses a GenBank format file.
 
 **Parameters**:
 
+* _Name_ : Defines node custom name. Blank field means that the node has the default name.
+
+* _Input_ : Type of data from read from GenBank file. _**[origin / features]**_
+
+* _Seq. number_ : In case of feature input, the number of the CDS data structure to be parsed. _(default: 1)_ 
+
 **Outputs**:
 
+The output Node-RED msg.payload property includes an object with 3 properties:
+
+* _msg.payload.sequence_ : this string type property can include a nucleotide sequence (ACTGUNKSYMWRBDHV-) in uppercase (if origin input has been selected).
+
+* _msg.payload.protein_ : this string type property can include an amino acid sequence (ADERNCFGQHILKMPSYTWVU*-) in uppercase (if features input has been selected).
+
+* _msg.payload.information_ : this property includes an structured object with data about the sequence information.
+   * if origin input is selected : Information gets the LOCUS string from Genbank File. 
+   * if features input is selected : Information gets the _protein_id_ property from the specific feature requested. 
