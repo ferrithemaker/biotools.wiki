@@ -71,6 +71,8 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Get subsequence](https://github.com/ferrithemaker/biotools/wiki/Get-subsequence-node)
 
+- [Sequence type](https://github.com/ferrithemaker/biotools/wiki/Sequence-type-node)
+
 ### Appendices
 
 **FASTAs NCBI supported types**
