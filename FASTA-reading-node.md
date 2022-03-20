@@ -10,9 +10,11 @@ The nucletodie and amino acid symobls are defined by IUB/IUPAC.
 
 **Parameters**:
 
-* _input_ : Type of data from FASTA file. _**[nucleotide / protein]**_
+* _Name_ : Defines node custom name. Blank field means that the node has the default name.
 
-* _seq. number_ : In case of multiFASTA file, the number of the FASTA data structure to be parsed. _(default: 1)_ 
+* _Input_ : Type of data from FASTA file. _**[nucleotide / protein]**_
+
+* _Seq. number_ : In case of multiFASTA file, the number of the FASTA data structure to be parsed. _(default: 1)_ 
 
 **Outputs**:
 
