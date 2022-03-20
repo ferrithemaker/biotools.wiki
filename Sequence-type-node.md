@@ -4,7 +4,7 @@ Returns the nucleotide sequence type.
 
 **Input** :
 
-msg.payload.sequence : Original nucleotide sequence string.
+* _msg.payload.sequence_ : Original nucleotide sequence string.
 
 **Parameters** :
 
