@@ -1,6 +1,6 @@
 **Description**:
 
-This node returns the RNAm transcription sequence of the original DNA sequence.
+This node returns the RNA transcription sequence of the original DNA sequence.
 
 **Input** :
 
@@ -12,4 +12,4 @@ This node returns the RNAm transcription sequence of the original DNA sequence.
 
 **Outputs** :
 
-* _msg.payload.sequence_ : RNAm transcribed nucleotide string.
+* _msg.payload.sequence_ : RNA transcribed nucleotide string.
