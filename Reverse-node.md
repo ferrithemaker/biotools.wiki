@@ -4,7 +4,7 @@ This node returns a reverse sequence of the original nucleotide sequence.
 
 **Input** :
 
-* _msg.payload.sequence_ : Original nucleotide string.
+* _msg.payload.sequence_ : Original nucleotide sequence string.
 
 **Parameters** :
 
@@ -12,4 +12,4 @@ This node returns a reverse sequence of the original nucleotide sequence.
 
 **Outputs** :
 
-* _msg.payload.sequence_ : Reverse nucleotide string.
+* _msg.payload.sequence_ : Reverse nucleotide sequence string.
