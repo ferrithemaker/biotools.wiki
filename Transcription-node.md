@@ -4,7 +4,7 @@ This node returns the RNA transcription sequence of the original DNA sequence.
 
 **Input** :
 
-* _msg.payload.sequence_ : RNA original nucleotide string.
+* _msg.payload.sequence_ : DNA original nucleotide string.
 
 **Parameters** :
 
