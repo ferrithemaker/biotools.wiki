@@ -57,6 +57,8 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [FASTA reading](https://github.com/ferrithemaker/biotools/wiki/FASTA-reading-node)
 
+- [FASTA output postprocessing] (https://github.com/ferrithemaker/biotools/wiki/FASTA-output-postprocessing)
+
 - [Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading-node)
 
 - [Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse-node)
@@ -161,15 +163,15 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 **Recomended Node-RED complementary nodes**
 
-- storage: read file (core)
+- storage: `read file` (core)
 
 Reads the contents of a file as either a string or binary buffer.
 
-- storage: write file (core)
+- storage: `write file` (core)
 
-Writes msg.payload to a file, either adding to the end or replacing the existing content. Alternatively, it can delete the file.
+Writes _msg.payload_ to a file, either adding to the end or replacing the existing content. Alternatively, it can delete the file.
 
-- sequence: split (core)
+- sequence: `split` (core)
 
 Splits a message into a sequence of messages.
 
