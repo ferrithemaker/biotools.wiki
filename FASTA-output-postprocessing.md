@@ -26,4 +26,4 @@ The nucletodie and amino acid symobls are defined by IUB/IUPAC.
 
 **Outputs**:
 
-* _msg.payload_ : This object contains the postprocessed FASTA formated data to be injected to `write file` native Node-RED module.
+* _msg.payload_ : This object contains the postprocessed FASTA formated data that will be injected to `write file` native Node-RED module.
