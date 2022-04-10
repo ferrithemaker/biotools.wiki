@@ -57,7 +57,7 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Processing FASTA file](https://github.com/ferrithemaker/biotools/wiki/processing-FASTA-file-node)
 
-- [FASTA output postprocessing](https://github.com/ferrithemaker/biotools/wiki/FASTA-output-postprocessing)
+- [FASTA file output](https://github.com/ferrithemaker/biotools/wiki/FASTA-file-output)
 
 - [Processing Genbank file](https://github.com/ferrithemaker/biotools/wiki/Processing-GenBank-file-node)
 
