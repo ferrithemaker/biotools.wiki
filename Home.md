@@ -59,7 +59,7 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [FASTA output postprocessing](https://github.com/ferrithemaker/biotools/wiki/FASTA-output-postprocessing)
 
-- [Genbank reading](https://github.com/ferrithemaker/biotools/wiki/Genbank-reading-node)
+- [Processing Genbank file](https://github.com/ferrithemaker/biotools/wiki/Processing-GenBank-file-node)
 
 - [Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse-node)
 
