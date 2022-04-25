@@ -24,4 +24,4 @@ Each input node requieres a data string of not degenerated nucletodide sequence 
 
 **Outputs** :
 
-* _msg.payload_ : The needleman-wunsch algorithm returns a two-dimensional array as **_[headA, outA],[headB, outB], ['aln', alignment],['score', z]_**
+* _msg.payload_ : The needleman-wunsch algorithm returns a two-dimensional array as **_[[headA, outA],[headB, outB], ['aln', alignment],['score', z]]_**
