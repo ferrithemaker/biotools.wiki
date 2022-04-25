@@ -16,6 +16,8 @@ The nucletodie and amino acid symobls are defined by IUB/IUPAC.
 
 * _Seq. number_ : In case of multiFASTA file, the number of the FASTA data structure to be parsed. _(default: 1)_ 
 
+* _Id_ : Defines a custom _Id_ for the node (this parameter is not releated with _Name_ parameter). This Id is requiered if this node is used as an input for a node with two inputs.
+
 **Outputs**:
 
 The output Node-RED msg.payload property includes an object with 3 properties:
