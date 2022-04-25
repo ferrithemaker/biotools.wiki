@@ -14,7 +14,7 @@ This node reads and parses a unformated nucleotide or amino acid sequence.
 
 * _Allow degenerate base symbols_ : Defines if the degenerate nucleotide base symbols defined by IUPAC/IUB will be parsed. **_[yes / no]_**
 
-* _Id_ : Defines a custom Id for the node (this parameter is not releated with _Name_ parameter). This Id is requiered if this node is used as an input for a node with two inputs.
+* _Id_ : Defines a custom _Id_ for the node (this parameter is not releated with _Name_ parameter). This Id is requiered if this node is used as an input for a node with two inputs.
 
 **Outputs** :
 
