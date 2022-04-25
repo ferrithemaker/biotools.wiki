@@ -1,6 +1,6 @@
 **Description** :
 
-Counts the number of nucleotides of the sequence **_[A / C / G / T / U / All]_**
+Counts the number of nucleotides of the sequence **_[A / C / G / T / U / All]_** (degenerated or not degenerated).
 
 **Input** :
 
