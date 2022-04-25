@@ -1,13 +1,13 @@
 
 **Description**:
 
-This node calculates the transition / transversion rate between two non degenerated nucleotide sequences.
+This node calculates the transition / transversion rate between two not degenerated nucleotide sequences.
 
 **Inputs** :
 
 This node requieres two different input nodes. Each input node requieres a diferent _Id_ parameter.
 
-Each input node requieres a data string of non degenerated nucletodide sequence at _msg.payload.sequence_ 
+Each input node requieres a data string of not degenerated nucletodide sequence at _msg.payload.sequence_ 
 
 * _msg.payload.sequence_ : Original nucleotide sequence string. 
 
