@@ -75,7 +75,11 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Sequence type](https://github.com/ferrithemaker/biotools/wiki/Sequence-type-node)
 
+- [Sequence count](https://github.com/ferrithemaker/biotools/wiki/Sequence-count-node)
+
 - [Hamming distance](https://github.com/ferrithemaker/biotools/wiki/Hamming-distance-node)
+
+
 
 ### Appendices
 
