@@ -83,7 +83,6 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Alignment analysis](https://github.com/ferrithemaker/biotools/wiki/Alignment-analysis-node)
 
-Alignment analysis node
 
 
 ### Appendices
