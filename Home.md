@@ -81,6 +81,10 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Transition transversion ratio](https://github.com/ferrithemaker/biotools/wiki/Transition-transversion-ratio-node)
 
+- [Alignment analysis](https://github.com/ferrithemaker/biotools/wiki/Alignment-analysis-node)
+
+Alignment analysis node
+
 
 ### Appendices
 
