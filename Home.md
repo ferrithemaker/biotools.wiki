@@ -79,6 +79,7 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Hamming distance](https://github.com/ferrithemaker/biotools/wiki/Hamming-distance-node)
 
+- [Transition transversion ratio](https://github.com/ferrithemaker/biotools/wiki/Transition-transversion-ratio-node)
 
 
 ### Appendices
