@@ -1,7 +1,7 @@
 
 **Description**:
 
-This node calculates hamming distance between two nucleotide sequences.
+This node calculates the hamming distance between two not degenerated nucleotide sequences.
 
 **Inputs** :
 
