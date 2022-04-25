@@ -1,7 +1,7 @@
 
 **Description**:
 
-This node calculates the transition / transversion rate between two nucleotide sequences.
+This node calculates the transition / transversion rate between two non degenerated nucleotide sequences.
 
 **Inputs** :
 
