@@ -14,6 +14,8 @@ This node reads and parses a GenBank format file.
 
 * _Seq. number_ : In case of feature input, the number of the CDS data structure to be parsed. _(default: 1)_ 
 
+* _Id_ : Defines a custom _Id_ for the node (this parameter is not releated with _Name_ parameter). This Id is requiered if this node is used as an input for a node with two inputs.
+
 **Outputs**:
 
 The output Node-RED msg.payload property includes an object with 3 properties:
