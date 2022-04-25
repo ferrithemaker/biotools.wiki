@@ -1,6 +1,6 @@
 **Description** :
 
-Returns the nucleotide sequence type.
+Counts the number of nucleotides of the sequence **_[A / C / G / T / U / All]_**
 
 **Input** :
 
