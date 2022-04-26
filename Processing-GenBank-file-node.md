@@ -20,7 +20,7 @@ This node reads and parses a GenBank format file.
 
 The output Node-RED msg.payload property includes an object with 4 properties:
 
-* _msg.payload.id : the id defined at the _Id_ parameter.
+* _msg.payload.id_ : the id defined at the _Id_ parameter.
 
 * _msg.payload.sequence_ : this string type property can include a nucleotide sequence (ACTGUNKSYMWRBDHV-) in uppercase (if origin input has been selected).
 
