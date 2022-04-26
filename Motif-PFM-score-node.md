@@ -8,7 +8,7 @@ This node requieres two different input nodes. Each input node requieres a difer
 
 * _msg.payload.PFMArray_ : The PFM array from the JASPAR PFM file (https://jaspar.genereg.net/docs/#raw-pfm-format)
 
-* _msg.payload.sequence: Nucleotide sequence string.
+* _msg.payload.sequence_ : Nucleotide sequence string.
 
 **Parameters**:
 
