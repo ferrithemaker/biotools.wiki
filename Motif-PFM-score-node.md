@@ -1,6 +1,6 @@
 **Description**: 
 
-This node calculates the score of binding sites between a JASPAR PFM (Position Frequency Matrix) matrix and a nucleotide sequence
+This node calculates the score of binding sites between a JASPAR PFM (Position Frequency Matrix) and a nucleotide sequence
 
 **Input**:
 
