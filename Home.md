@@ -85,6 +85,8 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Alignment analysis](https://github.com/ferrithemaker/biotools/wiki/Alignment-analysis-node)
 
+- [Motif PFM score](https://github.com/ferrithemaker/biotools/wiki/Motif-PFM-score-node)
+
 
 
 ### Appendices
