@@ -1,3 +1,7 @@
+## Objective
+
+Sequence management.
+
 ### Available nodes
 
 - [Reverse](https://github.com/ferrithemaker/biotools/wiki/Reverse-node)
