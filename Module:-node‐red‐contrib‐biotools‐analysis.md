@@ -1,4 +1,8 @@
-### Available nodes
+## Objective 
+
+Genomic sequence analysis.
+
+## Available nodes
 
 - [Sequence count](https://github.com/ferrithemaker/biotools/wiki/Sequence-count-node)
 
