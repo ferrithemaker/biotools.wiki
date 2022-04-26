@@ -16,7 +16,7 @@ This node reads and parses a nucleotide JASPAR PFM file. (https://jaspar.genereg
 
 The output Node-RED msg.payload property includes an object with 3 properties:
 
-* _msg.payload.id : the id defined at the _Id_ parameter.
+* _msg.payload.id_ : the id defined at the _Id_ parameter.
 
 * _msg.payload.information : the information header from the JASPAR PFM file.
 
