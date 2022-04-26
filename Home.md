@@ -55,7 +55,9 @@ Module name on npm or Node-RED module repository: _node-red-contrib-biotools_
 
 - [Preprocessing Raw data](https://github.com/ferrithemaker/biotools/wiki/Preprocessing-Raw-data-node)
 
-- [Processing FASTA file](https://github.com/ferrithemaker/biotools/wiki/processing-FASTA-file-node)
+- [Processing FASTA file](https://github.com/ferrithemaker/biotools/wiki/Processing-FASTA-file-node)
+
+- [Processing JASPAR file](https://github.com/ferrithemaker/biotools/wiki/Processing-JASPAR-file-node)
 
 - [FASTA file output](https://github.com/ferrithemaker/biotools/wiki/FASTA-file-output)
 
