@@ -18,6 +18,8 @@ This node reads and parses a unformated nucleotide or amino acid sequence.
 
 **Outputs** :
 
+* _msg.payload.id : the id defined at the _Id_ parameter.
+
 * _msg.payload.sequence_ : String of parsed nucleotide sequence.
 
 * _msg.payload.protein_ : String of parsed amino acid sequence.
