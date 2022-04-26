@@ -17,4 +17,4 @@ Each input node requieres a data string of not degenerated nucletodide sequence 
 
 **Outputs** :
 
-* _msg.payload_ : The hamming value. 
+* _msg.payload_ : The hamming distance value. 
