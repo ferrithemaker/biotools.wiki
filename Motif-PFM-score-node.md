@@ -24,4 +24,4 @@ The output Node-RED msg.payload property includes an object with 3 properties:
 
 * _msg.payload.PFMArray_ : the original PFM array from the JASPAR PFM file.
 
-* _msg.payload.score_ : the moif score using the PWM (Position Weight Matirx) method.
+* _msg.payload.score_ : the moif score using the PWM (Position Weight Matrix) method.
