@@ -18,6 +18,6 @@ The output Node-RED msg.payload property includes an object with 3 properties:
 
 * _msg.payload.id_ : the id defined at the _Id_ parameter.
 
-* _msg.payload.information : the information header from the JASPAR PFM file.
+* _msg.payload.information_ : the information header from the JASPAR PFM file.
 
-* _msg.payload.PFMArray : the PFM array from the JASPAR PFM file.
+* _msg.payload.PFMArray_ : the PFM array from the JASPAR PFM file.
