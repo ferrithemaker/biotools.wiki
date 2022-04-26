@@ -20,8 +20,6 @@ This node requieres two different input nodes. Each input node requieres a difer
 
 The output Node-RED msg.payload property includes an object with 3 properties:
 
-msg.payload = {"sequence":data_sequence,"PFMArray":data_pfm,"score":output_score};
-
 * _msg.payload.sequence_ : the original nucleotide sequence.
 
 * _msg.payload.PFMArray_ : the original PFM array from the JASPAR PFM file.
