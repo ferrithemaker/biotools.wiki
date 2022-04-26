@@ -20,7 +20,9 @@ The nucletodie and amino acid symobls are defined by IUB/IUPAC.
 
 **Outputs**:
 
-The output Node-RED msg.payload property includes an object with 3 properties:
+The output Node-RED msg.payload property includes an object with 4 properties:
+
+* _msg.payload.id : the id defined at the _Id_ parameter.
 
 * _msg.payload.sequence_ : this string type property can include a nucleotide sequence (ACTGUNKSYMWRBDHV-) in uppercase.
 
