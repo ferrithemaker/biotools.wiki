@@ -1,6 +1,6 @@
 **Description**: 
 
-This node reads and parses a nucleotide JASPAR PFM file. (https://jaspar.genereg.net/docs/#raw-pfm-format)
+This node reads and parses a nucleotide JASPAR PFM (Position Frequency Matrix) file. (https://jaspar.genereg.net/docs/#raw-pfm-format)
 
 **Input**:
 
