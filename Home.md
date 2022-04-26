@@ -49,11 +49,11 @@ https://github.com/ferrithemaker/biotools/issues
 
 The biotools modules available are:
 
-- Module name on npm or Node-RED module repository: [node-red-contrib-biotools](https://github.com/ferrithemaker/biotools/wiki/Module:-node-red-contrib-biotools)
+- Module name on npm or Node-RED module repository: [node-red-contrib-biotools](https://github.com/ferrithemaker/biotools/wiki/Module:-node-‐-red-‐-contrib-‐-biotools)
 
-- Module name on npm or Node-RED module repository: [node-red-contrib-biotools-sequence](https://github.com/ferrithemaker/biotools/wiki/Module:-node-red-contrib-biotools-sequence)
+- Module name on npm or Node-RED module repository: [node-red-contrib-biotools-sequence](https://github.com/ferrithemaker/biotools/wiki/Module:-node-‐-red-‐-contrib-‐-biotools-‐-sequence)
 
-- Module name on npm or Node-RED module repository: [node-red-contrib-biotools-analysis](https://github.com/ferrithemaker/biotools/wiki/Module:-node-red-contrib-analysis)
+- Module name on npm or Node-RED module repository: [node-red-contrib-biotools-analysis](https://github.com/ferrithemaker/biotools/wiki/Module:-node-‐-red-‐-contrib-‐-analysis)
 
 ### Appendices
 
