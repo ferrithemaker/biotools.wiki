@@ -1,6 +1,6 @@
 **Description** :
 
-Returns the nucleotide sequence type.
+This node returns the nucleotide sequence type.
 
 **Input** :
 
