@@ -53,7 +53,7 @@ The biotools modules available are:
 
 - Module name on npm or Node-RED module repository: [node-red-contrib-biotools-sequence](https://github.com/ferrithemaker/biotools/wiki/Module:-node‐red‐contrib‐biotools‐sequence). _Sequence management_.
 
-- Module name on npm or Node-RED module repository: [node-red-contrib-biotools-analysis](https://github.com/ferrithemaker/biotools/wiki/Module:-node‐red‐contrib‐biotools-analysis). _Genomic sequence analysis_.
+- Module name on npm or Node-RED module repository: [node-red-contrib-biotools-analysis](https://github.com/ferrithemaker/biotools/wiki/Module:-node‐red‐contrib‐biotools‐analysis). _Genomic sequence analysis_.
 
 
 ### Appendices
