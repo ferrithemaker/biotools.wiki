@@ -28,16 +28,24 @@ The goal of this project is the development of a genetic's related bioinfomatics
 
 This package is a node-red module implementing bioinformatic tools such as:
 
-- RAW sequence preprocessing.
-- FASTA file reading and parsing.
-- Genbank file reading and parsing.
-- Reverse sequencing.
-- Complementary sequence.
-- Transcription.
-- Translation.
-- Sequence management.
+- RAW sequence preprocessing. (node-red-contrib-biotools package)
+- FASTA file reading, writing and parsing. (node-red-contrib-biotools package)
+- JASPAR PFM file reading and parsing. (node-red-contrib-biotools package)
+- Genbank file reading and parsing. (node-red-contrib-biotools package)
+- Sequence type detection. (node-red-contrib-biotools-sequence package)
+- Nucleotide counting. (node-red-contrib-biotools-analysis package) 
+- Reverse sequencing. (node-red-contrib-biotools-sequence package)
+- Complementary sequence. (node-red-contrib-biotools-sequence package)
+- Transcription. (node-red-contrib-biotools-biotools-sequence package) 
+- Translation. (node-red-contrib-biotools-biotools-sequence package)
+- Sequence management. (node-red-contrib-biotools-sequence package)
+- Hamming distance. (node-red-contrib-biotools-analysis package)
+- Transition / transversion ratio. (node-red-contrib-biotools-analysis package)
+- Alignment analysis (needleman-wunsch algorithm) (node-red-contrib-biotools-ana
+lysis package)
+- Motif scores based on PFM matrix. (node-red-contrib-biotools-analysis package)
 
-This package is an alpha version for testing only purposes and there is no guarantee that the results will be accurate. 
+This package is a beta version for testing only purposes and there is no guarantee that the results will be accurate. 
 
 It may contain errors, the author assumes no responsibility or liability for any errors or omissions in the content of this project. 
 
