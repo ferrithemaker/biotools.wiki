@@ -14,7 +14,7 @@ After starting the Node-RED instance you can access to the main Node-RED web int
 
 After running the local Node-RED instance you will be able to install any of the Node-RED contrib packages from the Manage Palette option of the main menu (upper right corner of the screen).
 
-You must install _node-red-contrib-biotools_ package. This is the main package of the biotools project.
+You can install any of the available packages (_node-red-contrib-biotools_ / _node-red-contrib-biotools-sequence_ / _node-red-contrib-biotools-analysis_. The installation of all three packages is recomended.
 
 After installing the _node-red-contrib-biotools_ you will have all the biotools nodes available on the Node-RED modules / nodes section (left section of the screen)
 
