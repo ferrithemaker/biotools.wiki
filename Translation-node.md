@@ -14,5 +14,5 @@ The traslation procedure will silenty ignore degenerate base symobols to avoid a
 
 **Outputs** :
 
-* _msg.payload.protein : Translated amino acid sequence string.
+* _msg.payload.protein_ : Translated amino acid sequence string.
 
