@@ -16,7 +16,7 @@ After running the local Node-RED instance you will be able to install any of the
 
 You can install any of the available packages (_node-red-contrib-biotools_ / _node-red-contrib-biotools-sequence_ / _node-red-contrib-biotools-analysis_. The installation of all three packages is recomended.
 
-After installing the _node-red-contrib-biotools_ you will have all the biotools nodes available on the Node-RED modules / nodes section (left section of the screen)
+After installing the package(s) you will have all the biotools nodes available on the Node-RED modules / nodes section (left section of the screen)
 
 # Documetation (biotools main module)
 
